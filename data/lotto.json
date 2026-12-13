@@ -1,5 +1,19 @@
 [
   {
+    "round": 1254,
+    "numbers": [
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
+    ],
+    "bonus": 23,
+    "source": "dhlottery",
+    "updatedAt": "2026-12-13T11:37:37.112Z"
+  },
+  {
     "round": 1253,
     "numbers": [
       6,
